@@ -1,0 +1,248 @@
+/**
+ * Styles for Module 3 Assignment - Food, LLC
+ * Bootstrap-based responsive design
+ */
+
+/* General Styles */
+body {
+  font-family: 'Oxygen', sans-serif;
+  color: #333;
+  background-color: #fff;
+  padding: 0;
+  margin: 0;
+}
+
+/* Navbar Styles */
+#header-nav {
+  background-color: #f6b319;
+  border-radius: 0;
+  border: 0;
+  margin-bottom: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-header {
+  padding: 0;
+}
+
+.navbar-brand {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  height: auto;
+}
+
+.navbar-brand h1 {
+  font-family: 'Lora', serif;
+  color: #557c3e;
+  font-size: 1.8em;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.navbar-brand:hover {
+  text-decoration: none;
+}
+
+.navbar-brand:hover h1 {
+  color: #3d5a2a;
+}
+
+/* Navbar Toggle Button (Mobile) */
+.navbar-toggle {
+  border-color: #557c3e !important;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.navbar-toggle .icon-bar {
+  background-color: #557c3e !important;
+}
+
+.navbar-toggle:hover {
+  background-color: rgba(85, 124, 62, 0.1);
+}
+
+/* Mobile Navigation List */
+#nav-list {
+  margin: 0;
+  padding: 0;
+  background-color: #f6b319;
+}
+
+#nav-list li {
+  border-bottom: 1px solid rgba(85, 124, 62, 0.2);
+  padding: 0;
+}
+
+#nav-list li:last-child {
+  border-bottom: none;
+}
+
+#nav-list a {
+  color: #557c3e;
+  text-align: center;
+  padding: 15px;
+  display: block;
+  font-weight: 500;
+  font-size: 1.1em;
+}
+
+#nav-list a:hover {
+  background-color: rgba(85, 124, 62, 0.1);
+  color: #3d5a2a;
+}
+
+/* Main Content */
+#main-content {
+  padding: 30px 15px;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 2.5em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Content Sections */
+.content-section {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 25px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  height: 1000px;
+  overflow-y: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.content-section h3 {
+  color: #557c3e;
+  font-size: 1.8em;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.content-section p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-size: 1em;
+}
+
+/* Back to Top Link */
+.back-to-top {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f6b319;
+  color: #557c3e;
+  text-decoration: none;
+  border-radius: 3px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+  background-color: #e6a300;
+  text-decoration: none;
+}
+
+/* Responsive Grid Adjustments */
+@media (min-width: 768px) {
+  /* Desktop/Tablet: Hide mobile menu button and nav list */
+  .navbar-toggle {
+    display: none !important;
+  }
+  
+  #nav-list {
+    display: none !important;
+  }
+  
+  .navbar-brand {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  
+  .navbar-brand h1 {
+    font-size: 2em;
+  }
+  
+  #main-content {
+    padding: 40px 15px;
+  }
+  
+  h2 {
+    font-size: 3em;
+    margin-bottom: 50px;
+  }
+  
+  .content-section {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Mobile specific styles */
+  #header-nav {
+    margin-bottom: 0;
+  }
+  
+  .navbar-brand h1 {
+    font-size: 1.5em;
+  }
+  
+  #collapsable-nav {
+    background-color: #f6b319;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+  }
+  
+  #nav-list {
+    width: 100%;
+    margin: 0;
+  }
+  
+  .content-section {
+    margin-bottom: 20px;
+    height: 1000px;
+  }
+  
+  h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+  }
+  
+  .content-section h3 {
+    font-size: 1.4em;
+  }
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+/* Ensure proper spacing for grid system */
+.row {
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+[class*="col-"] {
+  padding-left: 15px;
+  padding-right: 15px;
+}
